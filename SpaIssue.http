@@ -1,0 +1,7 @@
+@SpaIssue_HostAddress = http://localhost:5138
+
+GET {{SpaIssue_HostAddress}}/
+###
+
+POST {{SpaIssue_HostAddress}}/
+###
